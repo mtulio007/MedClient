@@ -1,0 +1,6 @@
+{
+  "name": "MedClient",
+  "description": "Plataforma completa para gestão médica com prontuários eletrônicos, agenda flexível e banco de dados local com SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
